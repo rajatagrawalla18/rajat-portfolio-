@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600">
+  <rect width="960" height="600" rx="28" fill="#10171f"/>
+  <rect x="40" y="38" width="880" height="524" rx="18" fill="#f7faf9"/>
+  <rect x="40" y="38" width="880" height="86" rx="18" fill="#ffffff"/>
+  <rect x="68" y="66" width="150" height="34" rx="17" fill="#0d9488"/>
+  <text x="143" y="89" fill="#ffffff" font-family="Arial" font-size="20" text-anchor="middle" font-weight="700">NeedHub</text>
+  <rect x="520" y="68" width="360" height="30" rx="15" fill="#edf3f2"/>
+  <circle cx="548" cy="83" r="7" fill="#96aaa7"/>
+  <text x="568" y="89" fill="#78908d" font-family="Arial" font-size="14">Search services and needs</text>
+  <rect x="70" y="150" width="820" height="170" rx="16" fill="#dff4ef"/>
+  <text x="110" y="205" fill="#17312e" font-family="Arial" font-size="34" font-weight="700">Everything you need,</text>
+  <text x="110" y="248" fill="#17312e" font-family="Arial" font-size="34" font-weight="700">all in one place.</text>
+  <rect x="110" y="275" width="146" height="34" rx="17" fill="#0d9488"/>
+  <text x="183" y="297" fill="#ffffff" font-family="Arial" font-size="14" text-anchor="middle" font-weight="700">Explore Services</text>
+  <circle cx="748" cy="235" r="76" fill="#0d9488"/>
+  <circle cx="748" cy="235" r="48" fill="#72cabb"/>
+  <rect x="70" y="348" width="250" height="180" rx="14" fill="#ffffff" stroke="#dfe8e6"/>
+  <rect x="355" y="348" width="250" height="180" rx="14" fill="#ffffff" stroke="#dfe8e6"/>
+  <rect x="640" y="348" width="250" height="180" rx="14" fill="#ffffff" stroke="#dfe8e6"/>
+  <circle cx="195" cy="402" r="34" fill="#dff4ef"/>
+  <circle cx="480" cy="402" r="34" fill="#e8edf9"/>
+  <circle cx="765" cy="402" r="34" fill="#fff0dc"/>
+  <rect x="112" y="454" width="166" height="14" rx="7" fill="#b7c7c4"/>
+  <rect x="397" y="454" width="166" height="14" rx="7" fill="#b7c7c4"/>
+  <rect x="682" y="454" width="166" height="14" rx="7" fill="#b7c7c4"/>
+</svg>

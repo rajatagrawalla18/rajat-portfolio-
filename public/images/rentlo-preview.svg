@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600">
+  <rect width="960" height="600" rx="28" fill="#111827"/>
+  <rect x="40" y="38" width="880" height="524" rx="18" fill="#fbfaf7"/>
+  <rect x="40" y="38" width="880" height="88" rx="18" fill="#ffffff"/>
+  <text x="82" y="91" fill="#111827" font-family="Arial" font-size="28" font-weight="800">RentLo</text>
+  <rect x="470" y="68" width="280" height="30" rx="15" fill="#f0eee8"/>
+  <text x="496" y="89" fill="#8c8a83" font-family="Arial" font-size="14">Search rental items</text>
+  <rect x="770" y="62" width="116" height="42" rx="21" fill="#f59e0b"/>
+  <text x="828" y="88" fill="#ffffff" font-family="Arial" font-size="14" text-anchor="middle" font-weight="700">List Item</text>
+  <rect x="70" y="150" width="820" height="120" rx="16" fill="#f3ead9"/>
+  <text x="110" y="198" fill="#32281d" font-family="Arial" font-size="30" font-weight="700">Rent it. Use it.</text>
+  <text x="110" y="236" fill="#32281d" font-family="Arial" font-size="30" font-weight="700">Return it.</text>
+  <circle cx="760" cy="210" r="52" fill="#f59e0b"/>
+  <rect x="70" y="296" width="246" height="232" rx="14" fill="#ffffff" stroke="#e5e1d8"/>
+  <rect x="357" y="296" width="246" height="232" rx="14" fill="#ffffff" stroke="#e5e1d8"/>
+  <rect x="644" y="296" width="246" height="232" rx="14" fill="#ffffff" stroke="#e5e1d8"/>
+  <rect x="92" y="318" width="202" height="120" rx="10" fill="#dde7e2"/>
+  <rect x="379" y="318" width="202" height="120" rx="10" fill="#e8e1d3"/>
+  <rect x="666" y="318" width="202" height="120" rx="10" fill="#dfe5ef"/>
+  <circle cx="193" cy="378" r="34" fill="#77a18c"/>
+  <circle cx="480" cy="378" r="34" fill="#c59b67"/>
+  <circle cx="767" cy="378" r="34" fill="#7087ad"/>
+  <rect x="92" y="458" width="130" height="12" rx="6" fill="#7c7a72"/>
+  <rect x="379" y="458" width="130" height="12" rx="6" fill="#7c7a72"/>
+  <rect x="666" y="458" width="130" height="12" rx="6" fill="#7c7a72"/>
+</svg>
